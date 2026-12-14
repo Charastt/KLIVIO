@@ -440,21 +440,10 @@ input:focus-visible {
 }
 
 .contact .titre-section {
-  position: relative;
   display: inline-block;
   margin-bottom: 2.8rem;
-  padding: 0 1rem 1.5rem;
-}
-
-.contact .titre-section::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 80%;
-  height: 1px;
-  background-color: #42e695;
+  padding: 0 2rem 1.5rem;
+  border-bottom: 1px solid #b5b5b5;
 }
 
 .contact-form {
@@ -477,7 +466,6 @@ input:focus-visible {
   font-size: 0.85rem;
 }
 
-
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
   color: var(--blanc);
@@ -488,7 +476,6 @@ input:focus-visible {
   grid-column: 1 / -1;
   min-height: 10rem;
   resize: vertical;
-  resize: none;
 }
 
 .btn-envoyer {
@@ -702,6 +689,44 @@ input:focus-visible {
   .forma,
   .avis-liste {
     grid-template-columns: 1fr;
+  }
+
+  .forma {
+    justify-items: center;
+    gap: 2.5rem;
+  }
+
+  .carte {
+    width: 100%;
+    max-width: 16rem;
+  }
+
+  .formations {
+    padding: 2rem var(--marge-page) 2.5rem;
+  }
+
+  .btn-herov2 {
+    margin-top: 2.5rem;
+  }
+
+  .hero {
+    padding: 2.5rem 1.5rem 1.8rem;
+  }
+
+  .hero h1 {
+    font-size: 1.65rem;
+  }
+
+  .hero-slogan {
+    margin: 1.2rem 0 1.4rem;
+  }
+
+  .avis-clients {
+    padding: 2rem var(--marge-page) 2.5rem;
+  }
+
+  .avis-liste {
+    gap: 2.5rem;
   }
 
   .avis {
